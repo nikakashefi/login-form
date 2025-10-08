@@ -5,34 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Login Form </title>
-    <script>
-        // my data
-        var data = [
-            {username:'test', password:'test'},
-            {username:'test2', password:'test2'},
-            {username:'test3', password:'test3'},
-        ];
-        function login(username,password)
-        {
-            data.forEach(function(index){
-                if(index.username==username && index.password==password){
-                    alert("Welcome to Portal"+ username );
-                     document.body.classList.add("success");
-
-                return;
-                }
-            });
-            document.body.classList.add("error");
-            alert("Error:invalid Password or Username");
-        }
-        function validate(){
-            var username=document.getElementById("username").value;
-            var password=document.getElementById("password").value;
-            // alert(username);
-            login(username,password);
-
-        }
-    </script>
+    <script stc="javascript.js"></script>
 </head>
 <body>
 <div class="error" style="display: flex;justify-content: center;align-items: center;width: 100%;height: 100vh;background-color:transparent">  
